@@ -5,4 +5,4 @@ packages:
 - .
 
 nix:
-  enable: true
+  enable: false
